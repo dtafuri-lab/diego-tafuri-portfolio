@@ -15,6 +15,7 @@
   .description { max-width: 560px; margin: 0 0 32px 80px; font-size: 12px; line-height: 1.55; }
   .description a { text-decoration: underline; text-underline-offset: 2px; }
   .extra-note { margin-top: 80px; }
+  .description strong { font-weight: 600; }
   .description p + p { margin-top: .8em; }
   @media (max-width: 600px) { .description { margin-left: 0; } }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 40px 20px; }
@@ -60,14 +61,15 @@
       title: "Outside the Gate — Umbria Arts", type: "",
       description: [
         `An 8.5 × 11 in. flyer for ${link("Umbria Arts", "https://www.instagram.com/umbriaarts/")} that folds into quarters. Its edge is cut into four tabs that reveal the dates first; unfolded, the full sheet introduces the exhibition.`,
-        "The flyer maps the programming from October 17 to November 15, including the events hosted alongside the show. Printed in an edition of 80, the design was also adapted into an Instagram post announcing the exhibition and listing the works on view.",
+        "The flyer maps the programming from October 17 to November 15, including the events hosted alongside the show. The design was also adapted into an Instagram post announcing the exhibition and listing the works on view.",
+        "<strong>Printed in an edition of 80.</strong>",
       ],
       images: Array.from({ length: 10 }, (_, i) => `kwan-${i + 1}.jpg`),
       extra: { note: "Catalogue of the exhibited works available for purchase.", images: ["exhibition-guidelines-1.jpg", "exhibition-guidelines-2.jpg"] },
     },
     {
       title: "Overlooked Places — Alexandra Kampyli", type: "Thesis Exhibition Poster", wide: true,
-      description: [`Poster for Overlooked Places, ${link("Alexandra Kampyli", "https://alexandrakampyli.com/")}'s thesis exhibition at the Steuben Gallery, Pratt Institute, on April 13, 2026. Printed in an edition of 50 and posted across campus.`],
+      description: [`Poster for Overlooked Places, ${link("Alexandra Kampyli", "https://alexandrakampyli.com/")}'s thesis exhibition at the Steuben Gallery, Pratt Institute, on April 13, 2026.`, "<strong>Printed in an edition of 50 and posted across campus.</strong>"],
       images: ["exhibition-alexandra.jpg"],
     },
     {
@@ -82,7 +84,7 @@
     },
     {
       title: "Poetic Communal Archive — Clockface Press, Umbria Arts & Tomorrow Today", type: "Bookmark",
-      description: [`A bookmark announcing the new issue of Poetic Communal Archive, a zine published with ${link("Clockface Press", "https://www.clockfacepress.com")}, ${link("Umbria Arts", "https://www.instagram.com/umbriaarts/")} and ${link("Tomorrow Today", "https://tomorrowtoday.us")}. Printed in an edition of 50 and distributed with the zine.`],
+      description: [`A bookmark announcing the new issue of Poetic Communal Archive, a zine published with ${link("Clockface Press", "https://www.clockfacepress.com")}, ${link("Umbria Arts", "https://www.instagram.com/umbriaarts/")} and ${link("Tomorrow Today", "https://tomorrowtoday.us")}.`, "<strong>Printed in an edition of 50 and distributed with the zine.</strong>"],
       images: ["flyer-1.jpg", "flyer-2.jpg", "flyer-3.jpg"],
     },
     {
