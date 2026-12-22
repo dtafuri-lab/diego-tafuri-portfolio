@@ -20,6 +20,7 @@
   @media (max-width: 600px) { .description { margin-left: 0; } }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 40px 20px; }
   figure { cursor: crosshair; }
+  .grid.uniform img { aspect-ratio: 4 / 5; object-fit: cover; }
   .grid.wide figure { grid-column: span 2; }
   @media (max-width: 600px) { .grid.wide figure { grid-column: auto; } }
   figure img { width: 100%; height: auto; display: block; background: #e9e6e0; }
@@ -68,7 +69,7 @@
       extra: { note: "Catalogue of the exhibited works available for purchase.", images: ["exhibition-guidelines-1.jpg", "exhibition-guidelines-2.jpg"] },
     },
     {
-      title: "Overlooked Places — Alexandra Kampyli", type: "Thesis Exhibition Poster", wide: true,
+      title: "Overlooked Places — Alexandra Kampyli", type: "", wide: true,
       description: [`Poster for Overlooked Places, ${link("Alexandra Kampyli", "https://alexandrakampyli.com/")}'s thesis exhibition at the Steuben Gallery, Pratt Institute, on April 13, 2026.`, "Printed in an edition of 50."],
       images: ["exhibition-alexandra.jpg"],
     },
@@ -84,7 +85,7 @@
     },
     {
       title: "Poetic Communal Archive — Clockface Press, Umbria Arts & Tomorrow Today", type: "Bookmark",
-      description: [`A bookmark announcing the new issue of Poetic Communal Archive, a zine published with ${link("Clockface Press", "https://www.clockfacepress.com")}, ${link("Umbria Arts", "https://www.instagram.com/umbriaarts/")} and ${link("Tomorrow Today", "https://tomorrowtoday.us")}.`, "<strong>Printed in an edition of 50 and distributed with the zine.</strong>"],
+      description: [`A bookmark announcing the new issue of Poetic Communal Archive, a zine published with ${link("Clockface Press", "https://www.clockfacepress.com")}, ${link("Umbria Arts", "https://www.instagram.com/umbriaarts/")} and ${link("Tomorrow Today", "https://tomorrowtoday.us")}.`, "<strong>Printed in an edition of 50.</strong>"],
       images: ["flyer-1.jpg", "flyer-2.jpg", "flyer-3.jpg"],
     },
     {
@@ -98,8 +99,8 @@
       images: [2, 4, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 43].map(n => `lumberyard-${n}.jpg`),
     },
     {
-      title: "Gallery — Umbria Arts", type: "Product Photography",
-      description: ["Photographs highlighting new pieces in the gallery. The shoot orbited the space, with the images arranged into simple layouts."],
+      title: "Gallery — Umbria Arts", type: "", uniform: true,
+      description: ["A shoot made to update customers on Instagram about new and upcoming pieces in the space."],
       images: Array.from({ length: 6 }, (_, i) => `photo-${i + 1}.jpg`),
     },
   ];
@@ -129,7 +130,7 @@
       <section class="project" id="${id}">
         <div class="project-head"><span>${num}</span><h2>${p.title}</h2><span class="muted">${p.type}</span></div>
         ${desc}
-        <div class="grid${p.wide ? " wide" : ""}">${figs}</div>${extra}
+        <div class="grid${p.wide ? " wide" : ""}${p.uniform ? " uniform" : ""}">${figs}</div>${extra}
       </section>`);
   });
 
